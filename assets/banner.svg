@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Fernando Cruz, estudiante de Ingeniería en Sistemas Computacionales en el TecNM Oaxaca">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f81f7"/><stop offset="1" stop-color="#a371f7"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#21262d" stroke-width="1"/></pattern>
+    <style>
+      .t{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+      .m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+      .a{opacity:0;animation:in 1s ease forwards}
+      .d1{animation-delay:.2s}
+      .d2{animation-delay:.7s}
+      .d3{animation-delay:1.2s}
+      @keyframes in{from{opacity:0}to{opacity:1}}
+      @keyframes bl{50%{opacity:0}}
+      .c{animation:bl 1s step-end infinite}
+      @keyframes sl{from{stroke-dashoffset:520}to{stroke-dashoffset:0}}
+      .l{stroke-dasharray:520;animation:sl 1.6s ease forwards}
+    </style>
+  </defs>
+  <rect width="1200" height="260" rx="12" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="12" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="12" fill="none" stroke="#30363d"/>
+  <text x="1130" y="190" text-anchor="end" class="m" font-size="150" font-weight="700" fill="#161b22" stroke="#21262d">&lt;/&gt;</text>
+  <text x="80" y="108" class="t a d1" font-size="56" font-weight="700" fill="#f0f6fc">Fernando Cruz</text>
+  <line x1="80" y1="130" x2="600" y2="130" stroke="url(#acc)" stroke-width="3" stroke-linecap="round" class="l"/>
+  <text x="80" y="170" class="t a d2" font-size="24" fill="#c9d1d9">Ingeniería en Sistemas Computacionales · TecNM Oaxaca</text>
+  <text x="80" y="212" class="m a d3" font-size="20" fill="#58a6ff">Desarrollo web y móvil · Buscando prácticas y empleo<tspan class="c" fill="#a371f7"> _</tspan></text>
+</svg>
