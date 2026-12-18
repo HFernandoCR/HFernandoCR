@@ -1,10 +1,6 @@
 <div align="center">
 
-# Fernando Cruz
-
-**Estudiante de Ingeniería en Sistemas Computacionales · TecNM Campus Oaxaca**
-
-Desarrollo web y móvil · Buscando prácticas y empleo
+<img src="assets/banner.svg" alt="Fernando Cruz, estudiante de Ingeniería en Sistemas Computacionales" width="100%">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-HFernandoCR-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/HFernandoCR)
 
