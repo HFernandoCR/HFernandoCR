@@ -24,5 +24,5 @@
   <text x="80" y="108" class="t a d1" font-size="56" font-weight="700" fill="#f0f6fc">Fernando Cruz</text>
   <line x1="80" y1="130" x2="600" y2="130" stroke="url(#acc)" stroke-width="3" stroke-linecap="round" class="l"/>
   <text x="80" y="170" class="t a d2" font-size="24" fill="#c9d1d9">Ingeniería en Sistemas Computacionales · TecNM Oaxaca</text>
-  <text x="80" y="212" class="m a d3" font-size="20" fill="#58a6ff">Desarrollo web y móvil · Buscando prácticas y empleo<tspan class="c" fill="#a371f7"> _</tspan></text>
+  <text x="80" y="212" class="m a d3" font-size="20" fill="#58a6ff">Desarrollo web y móvil<tspan class="c" fill="#a371f7"> _</tspan></text>
 </svg>
