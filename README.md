@@ -62,7 +62,15 @@ Estudiante del último semestre de Ingeniería en Sistemas Computacionales en el
 - Explorando inteligencia artificial en el borde (edge AI) con Arduino y Edge Impulse.
 - Buscando prácticas profesionales o un primer empleo en desarrollo de software.
 
-- ---
+---
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HFernandoCR/HFernandoCR/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HFernandoCR/HFernandoCR/output/snake.svg">
+  <img alt="Animación de contribuciones de GitHub" src="https://raw.githubusercontent.com/HFernandoCR/HFernandoCR/output/snake.svg">
+</picture>
+</p>
 
 <div align="center">
 
